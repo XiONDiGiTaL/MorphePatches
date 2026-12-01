@@ -116,6 +116,24 @@
       </div>
     </section>
 
+    <!-- ---------------------------------------------------- mirror blazeftl -->
+    <section class="mirror-band" id="blazeFTL" style="padding-top: 14px;">
+      <div class="wrap">
+        <div class="panel mirror-band__panel">
+          <div>
+            <p class="eyebrow">Mirror</p>
+            <h2 class="mirror-band__title">Mirror of the BlazeFTL patches</h2>
+            <p class="mirror-band__note">BlazeFTL's FTL-Patches, kept on GitLab under the GPLv3 with his own bundle beside the sources.</p>
+            <p class="mirror-band__note mirror-band__status" data-blazeftl-note>The button enables once the mirror metadata resolves.</p>
+          </div>
+          <div class="mirror-band__actions">
+            <a class="btn btn--primary btn--sm" data-blazeftl-add href="https://morphe.software/add-source?gitlab=XiONDiGiTaL/blazeftl-morphe-patches">Add BlazeFTL to Morphe</a>
+            <a class="btn btn--ghost btn--sm" href="https://gitlab.com/XiONDiGiTaL/blazeftl-morphe-patches">View the mirror ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- --------------------------------------------------------- patches -->
     <section class="section" id="patches">
       <div class="wrap">
@@ -568,6 +586,7 @@
 
 <script src="release-version.js?v=2"></script>
 <script src="hoodles-status.js"></script>
+<script src="blazeftl-status.js"></script>
 <script>
   document.querySelectorAll("[data-copy]").forEach(function (button) {
     button.addEventListener("click", function () {
